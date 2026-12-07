@@ -1,0 +1,376 @@
+-- Merging decision tree log ---
+manifest
+ADDED from E:\Mobile\JetPackNavigatePeopleRoomCrudStarter\app\src\main\AndroidManifest.xml:2:1-17:12
+INJECTED from E:\Mobile\JetPackNavigatePeopleRoomCrudStarter\app\src\main\AndroidManifest.xml:2:1-17:12
+INJECTED from E:\Mobile\JetPackNavigatePeopleRoomCrudStarter\app\src\main\AndroidManifest.xml:2:1-17:12
+INJECTED from E:\Mobile\JetPackNavigatePeopleRoomCrudStarter\app\src\main\AndroidManifest.xml:2:1-17:12
+MERGED from [androidx.navigation:navigation-common:2.8.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\5f86bea2b41a482ac6f06e98e90952c2\workspace\transformed\navigation-common-2.8.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-runtime:2.8.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\b54f81f9662e0fdb93c628ea019e5d19\workspace\transformed\navigation-runtime-2.8.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\5098b3b1a741209957ceb6eeb9de4f31\workspace\transformed\navigation-common-ktx-2.8.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\b82f1a59aec8ee1d18605db0b9c92656\workspace\transformed\navigation-runtime-ktx-2.8.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-compose:2.8.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\2ea11101b83127774426809b321c5f8e\workspace\transformed\navigation-compose-2.8.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material3:material3-android:1.3.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\8d09c8af1e97feaa083cf2eabf86f266\workspace\transformed\material3-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-compose:1.9.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\67e2899cb3733363b7153a71456583ca\workspace\transformed\activity-compose-1.9.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.7.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\0cd31f6d9bfde0935215134eb4321128\workspace\transformed\material-ripple-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.7.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\0f91ffef0cc505b556ee35ef647585fb\workspace\transformed\foundation-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\f51bec60c15709b0eeb76fa4fbcc653f\workspace\transformed\foundation-layout-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.7.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\a8041db9cb614c4520a7a9e9592c6f64\workspace\transformed\animation-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.7.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\8d43bf5798ecdf3c5c571e0b003380fb\workspace\transformed\animation-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\201fd2727868658dff58bf4563d9dee1\workspace\transformed\ui-unit-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\d9706ba98c92e5d381d546bb49225343\workspace\transformed\ui-graphics-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\87d18b2beabb15f5a7e64ce31cb9556a\workspace\transformed\ui-geometry-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.7.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\e30a6d5412ee6d484b061c18a5be87a9\workspace\transformed\ui-util-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.7.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\2385b2267ee5d6b38002e7814ebc6aee\workspace\transformed\ui-text-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-test-manifest:1.7.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\9009b54f47de035f5d5ce85b65a06525\workspace\transformed\ui-test-manifest-1.7.3\AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\1b25ecc3d8079a5600dd286b544de815\workspace\transformed\material-icons-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\ad1f443d84fcca8c87d9a09cdf872a79\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.test.ext:junit-ktx:1.3.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\0866612fd1673a2d821d568823eda8c2\workspace\transformed\junit-ktx-1.3.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.test.ext:junit:1.3.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\adf863a5929101c801fe15cdb961300a\workspace\transformed\junit-1.3.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.test:core:1.7.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\f7abd21a581d4a4d8ad406787fcf11f7\workspace\transformed\core-1.7.0\AndroidManifest.xml:17:1-53:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\aba3cec9c02baea60aef4f4001ddf642\workspace\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\6d985e2ac4f40c14ed7cfbdb7bc2b4cd\workspace\transformed\savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\8166fb5a886adaacc7e55bb1a14a7423\workspace\transformed\lifecycle-livedata-core-2.8.3\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\4e2cea83bbc3c9ee01db66ee464d1d6d\workspace\transformed\lifecycle-viewmodel-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\0a7d3a5970cca711b2ff594f80e0d8ec\workspace\transformed\lifecycle-runtime-ktx-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\4dea38941a5d14bd168e85b262b76b64\workspace\transformed\lifecycle-runtime-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\68578cac37cc5da0f079f6b069c837ae\workspace\transformed\lifecycle-viewmodel-savedstate-2.8.3\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\d8f7e0381fb9548c00de639687029112\workspace\transformed\lifecycle-viewmodel-ktx-2.8.3\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\da0382a80aa62e16e074f105fb9a8d6c\workspace\transformed\lifecycle-process-2.8.3\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\e41faba65f9b78fa4d5dd1b98bb6d527\workspace\transformed\lifecycle-runtime-compose-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\3a02516e308351161bb3621d49110803\workspace\transformed\lifecycle-viewmodel-compose-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.7.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\2286dba655325cd7d07c0823ad3b502d\workspace\transformed\ui-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-ktx:1.9.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\fb1691e31f8496915b4aa7671cd441e1\workspace\transformed\activity-ktx-1.9.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity:1.9.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\2711bdbbbac9eb2dd1761b66a62c6373\workspace\transformed\activity-1.9.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\e7d01ce5c6d188b0f333c93dcc7eccfd\workspace\transformed\autofill-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.graphics:graphics-path:1.0.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\4124104c3659889adcc7e3f5794ad3c2\workspace\transformed\graphics-path-1.0.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core:1.13.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\e9497ea5da873dc18a9c630a32c955b8\workspace\transformed\core-1.13.1\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\83def72db7e1e6d2727178d215becbbc\workspace\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.13.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\b2b409bfff02e5b5f648da072159668f\workspace\transformed\core-ktx-1.13.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.room:room-runtime-android:2.8.5] C:\Users\Victus\.gradle\caches\9.3.0\transforms\daa8d98cd73e53e96ef701963718c4c7\workspace\transformed\room-runtime\AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.room:room-ktx:2.8.5] C:\Users\Victus\.gradle\caches\9.3.0\transforms\de665b5b6ac6a121e8e7a65188497164\workspace\transformed\room-ktx-2.8.5\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\c7dce907cad889497816af36fa83a4da\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\af29c6c83cf4236f5b33fb7106e43a2e\workspace\transformed\runtime-saveable-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.7.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\5cb0f5fd0aa55cc0f0fe339e31f3dc60\workspace\transformed\runtime-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.test.services:storage:1.6.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\1acc7fdfc0707996f8738542d1292ab7\workspace\transformed\storage-1.6.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.test:monitor:1.8.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\e16a9b966baee836a2d8873858501b5f\workspace\transformed\monitor-1.8.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.annotation:annotation-experimental:1.5.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\deb58b8c9d07a378243e33088561cda9\workspace\transformed\annotation-experimental-1.5.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\c506f5b9d9a7546ac8b299b985a574fa\workspace\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\ae5772b2513bacaa374ecb69e3f945cc\workspace\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\479028652969c9a02fce7c7e93389a95\workspace\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\bb16132962ad6a61afcf9cbb83a09398\workspace\transformed\startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.1.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\543604ac9d5ebf7d28089493007dff5b\workspace\transformed\tracing-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.sqlite:sqlite-framework-android:2.6.2] C:\Users\Victus\.gradle\caches\9.3.0\transforms\a7688a1a8b96147930d1f8057f4de115\workspace\transformed\sqlite-framework\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite-android:2.6.2] C:\Users\Victus\.gradle\caches\9.3.0\transforms\e78cc2fd161a6961f23d19d931e3f090\workspace\transformed\sqlite\AndroidManifest.xml:17:1-22:12
+	package
+		INJECTED from E:\Mobile\JetPackNavigatePeopleRoomCrudStarter\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from E:\Mobile\JetPackNavigatePeopleRoomCrudStarter\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from E:\Mobile\JetPackNavigatePeopleRoomCrudStarter\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from E:\Mobile\JetPackNavigatePeopleRoomCrudStarter\app\src\main\AndroidManifest.xml:2:11-69
+application
+ADDED from E:\Mobile\JetPackNavigatePeopleRoomCrudStarter\app\src\main\AndroidManifest.xml:4:5-15:19
+INJECTED from E:\Mobile\JetPackNavigatePeopleRoomCrudStarter\app\src\main\AndroidManifest.xml:4:5-15:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.7.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\9009b54f47de035f5d5ce85b65a06525\workspace\transformed\ui-test-manifest-1.7.3\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.7.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\9009b54f47de035f5d5ce85b65a06525\workspace\transformed\ui-test-manifest-1.7.3\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\ad1f443d84fcca8c87d9a09cdf872a79\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\ad1f443d84fcca8c87d9a09cdf872a79\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.test:core:1.7.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\f7abd21a581d4a4d8ad406787fcf11f7\workspace\transformed\core-1.7.0\AndroidManifest.xml:26:5-51:19
+MERGED from [androidx.test:core:1.7.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\f7abd21a581d4a4d8ad406787fcf11f7\workspace\transformed\core-1.7.0\AndroidManifest.xml:26:5-51:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\da0382a80aa62e16e074f105fb9a8d6c\workspace\transformed\lifecycle-process-2.8.3\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\da0382a80aa62e16e074f105fb9a8d6c\workspace\transformed\lifecycle-process-2.8.3\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.13.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\e9497ea5da873dc18a9c630a32c955b8\workspace\transformed\core-1.13.1\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\e9497ea5da873dc18a9c630a32c955b8\workspace\transformed\core-1.13.1\AndroidManifest.xml:28:5-89
+MERGED from [androidx.room:room-runtime-android:2.8.5] C:\Users\Victus\.gradle\caches\9.3.0\transforms\daa8d98cd73e53e96ef701963718c4c7\workspace\transformed\room-runtime\AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.room:room-runtime-android:2.8.5] C:\Users\Victus\.gradle\caches\9.3.0\transforms\daa8d98cd73e53e96ef701963718c4c7\workspace\transformed\room-runtime\AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\c7dce907cad889497816af36fa83a4da\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\c7dce907cad889497816af36fa83a4da\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\ae5772b2513bacaa374ecb69e3f945cc\workspace\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\ae5772b2513bacaa374ecb69e3f945cc\workspace\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\bb16132962ad6a61afcf9cbb83a09398\workspace\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\bb16132962ad6a61afcf9cbb83a09398\workspace\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from E:\Mobile\JetPackNavigatePeopleRoomCrudStarter\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\e9497ea5da873dc18a9c630a32c955b8\workspace\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+	android:label
+		ADDED from E:\Mobile\JetPackNavigatePeopleRoomCrudStarter\app\src\main\AndroidManifest.xml:5:9-54
+	android:allowBackup
+		ADDED from E:\Mobile\JetPackNavigatePeopleRoomCrudStarter\app\src\main\AndroidManifest.xml:6:9-35
+activity#com.example.jetpacknavigatepeopleroomcrud.MainActivity
+ADDED from E:\Mobile\JetPackNavigatePeopleRoomCrudStarter\app\src\main\AndroidManifest.xml:7:9-14:20
+	android:exported
+		ADDED from E:\Mobile\JetPackNavigatePeopleRoomCrudStarter\app\src\main\AndroidManifest.xml:9:13-36
+	android:name
+		ADDED from E:\Mobile\JetPackNavigatePeopleRoomCrudStarter\app\src\main\AndroidManifest.xml:8:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from E:\Mobile\JetPackNavigatePeopleRoomCrudStarter\app\src\main\AndroidManifest.xml:10:13-13:29
+action#android.intent.action.MAIN
+ADDED from E:\Mobile\JetPackNavigatePeopleRoomCrudStarter\app\src\main\AndroidManifest.xml:11:17-69
+	android:name
+		ADDED from E:\Mobile\JetPackNavigatePeopleRoomCrudStarter\app\src\main\AndroidManifest.xml:11:25-66
+category#android.intent.category.LAUNCHER
+ADDED from E:\Mobile\JetPackNavigatePeopleRoomCrudStarter\app\src\main\AndroidManifest.xml:12:17-77
+	android:name
+		ADDED from E:\Mobile\JetPackNavigatePeopleRoomCrudStarter\app\src\main\AndroidManifest.xml:12:27-74
+uses-sdk
+INJECTED from E:\Mobile\JetPackNavigatePeopleRoomCrudStarter\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from E:\Mobile\JetPackNavigatePeopleRoomCrudStarter\app\src\main\AndroidManifest.xml
+INJECTED from E:\Mobile\JetPackNavigatePeopleRoomCrudStarter\app\src\main\AndroidManifest.xml
+MERGED from [androidx.navigation:navigation-common:2.8.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\5f86bea2b41a482ac6f06e98e90952c2\workspace\transformed\navigation-common-2.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common:2.8.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\5f86bea2b41a482ac6f06e98e90952c2\workspace\transformed\navigation-common-2.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.8.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\b54f81f9662e0fdb93c628ea019e5d19\workspace\transformed\navigation-runtime-2.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.8.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\b54f81f9662e0fdb93c628ea019e5d19\workspace\transformed\navigation-runtime-2.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\5098b3b1a741209957ceb6eeb9de4f31\workspace\transformed\navigation-common-ktx-2.8.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\5098b3b1a741209957ceb6eeb9de4f31\workspace\transformed\navigation-common-ktx-2.8.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\b82f1a59aec8ee1d18605db0b9c92656\workspace\transformed\navigation-runtime-ktx-2.8.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\b82f1a59aec8ee1d18605db0b9c92656\workspace\transformed\navigation-runtime-ktx-2.8.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.8.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\2ea11101b83127774426809b321c5f8e\workspace\transformed\navigation-compose-2.8.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.8.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\2ea11101b83127774426809b321c5f8e\workspace\transformed\navigation-compose-2.8.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\8d09c8af1e97feaa083cf2eabf86f266\workspace\transformed\material3-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\8d09c8af1e97feaa083cf2eabf86f266\workspace\transformed\material3-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-compose:1.9.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\67e2899cb3733363b7153a71456583ca\workspace\transformed\activity-compose-1.9.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.9.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\67e2899cb3733363b7153a71456583ca\workspace\transformed\activity-compose-1.9.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\0cd31f6d9bfde0935215134eb4321128\workspace\transformed\material-ripple-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\0cd31f6d9bfde0935215134eb4321128\workspace\transformed\material-ripple-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.7.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\0f91ffef0cc505b556ee35ef647585fb\workspace\transformed\foundation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.7.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\0f91ffef0cc505b556ee35ef647585fb\workspace\transformed\foundation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\f51bec60c15709b0eeb76fa4fbcc653f\workspace\transformed\foundation-layout-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\f51bec60c15709b0eeb76fa4fbcc653f\workspace\transformed\foundation-layout-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.7.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\a8041db9cb614c4520a7a9e9592c6f64\workspace\transformed\animation-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.7.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\a8041db9cb614c4520a7a9e9592c6f64\workspace\transformed\animation-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.7.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\8d43bf5798ecdf3c5c571e0b003380fb\workspace\transformed\animation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.7.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\8d43bf5798ecdf3c5c571e0b003380fb\workspace\transformed\animation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\201fd2727868658dff58bf4563d9dee1\workspace\transformed\ui-unit-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\201fd2727868658dff58bf4563d9dee1\workspace\transformed\ui-unit-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\d9706ba98c92e5d381d546bb49225343\workspace\transformed\ui-graphics-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\d9706ba98c92e5d381d546bb49225343\workspace\transformed\ui-graphics-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\87d18b2beabb15f5a7e64ce31cb9556a\workspace\transformed\ui-geometry-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\87d18b2beabb15f5a7e64ce31cb9556a\workspace\transformed\ui-geometry-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.7.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\e30a6d5412ee6d484b061c18a5be87a9\workspace\transformed\ui-util-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.7.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\e30a6d5412ee6d484b061c18a5be87a9\workspace\transformed\ui-util-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.7.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\2385b2267ee5d6b38002e7814ebc6aee\workspace\transformed\ui-text-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.7.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\2385b2267ee5d6b38002e7814ebc6aee\workspace\transformed\ui-text-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.7.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\9009b54f47de035f5d5ce85b65a06525\workspace\transformed\ui-test-manifest-1.7.3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.7.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\9009b54f47de035f5d5ce85b65a06525\workspace\transformed\ui-test-manifest-1.7.3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\1b25ecc3d8079a5600dd286b544de815\workspace\transformed\material-icons-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\1b25ecc3d8079a5600dd286b544de815\workspace\transformed\material-icons-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\ad1f443d84fcca8c87d9a09cdf872a79\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\ad1f443d84fcca8c87d9a09cdf872a79\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.test.ext:junit-ktx:1.3.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\0866612fd1673a2d821d568823eda8c2\workspace\transformed\junit-ktx-1.3.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.test.ext:junit-ktx:1.3.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\0866612fd1673a2d821d568823eda8c2\workspace\transformed\junit-ktx-1.3.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.test.ext:junit:1.3.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\adf863a5929101c801fe15cdb961300a\workspace\transformed\junit-1.3.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.test.ext:junit:1.3.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\adf863a5929101c801fe15cdb961300a\workspace\transformed\junit-1.3.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.test:core:1.7.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\f7abd21a581d4a4d8ad406787fcf11f7\workspace\transformed\core-1.7.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.test:core:1.7.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\f7abd21a581d4a4d8ad406787fcf11f7\workspace\transformed\core-1.7.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\aba3cec9c02baea60aef4f4001ddf642\workspace\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\aba3cec9c02baea60aef4f4001ddf642\workspace\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\6d985e2ac4f40c14ed7cfbdb7bc2b4cd\workspace\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\6d985e2ac4f40c14ed7cfbdb7bc2b4cd\workspace\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\8166fb5a886adaacc7e55bb1a14a7423\workspace\transformed\lifecycle-livedata-core-2.8.3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\8166fb5a886adaacc7e55bb1a14a7423\workspace\transformed\lifecycle-livedata-core-2.8.3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\4e2cea83bbc3c9ee01db66ee464d1d6d\workspace\transformed\lifecycle-viewmodel-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\4e2cea83bbc3c9ee01db66ee464d1d6d\workspace\transformed\lifecycle-viewmodel-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\0a7d3a5970cca711b2ff594f80e0d8ec\workspace\transformed\lifecycle-runtime-ktx-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\0a7d3a5970cca711b2ff594f80e0d8ec\workspace\transformed\lifecycle-runtime-ktx-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\4dea38941a5d14bd168e85b262b76b64\workspace\transformed\lifecycle-runtime-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\4dea38941a5d14bd168e85b262b76b64\workspace\transformed\lifecycle-runtime-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\68578cac37cc5da0f079f6b069c837ae\workspace\transformed\lifecycle-viewmodel-savedstate-2.8.3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\68578cac37cc5da0f079f6b069c837ae\workspace\transformed\lifecycle-viewmodel-savedstate-2.8.3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\d8f7e0381fb9548c00de639687029112\workspace\transformed\lifecycle-viewmodel-ktx-2.8.3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\d8f7e0381fb9548c00de639687029112\workspace\transformed\lifecycle-viewmodel-ktx-2.8.3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\da0382a80aa62e16e074f105fb9a8d6c\workspace\transformed\lifecycle-process-2.8.3\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\da0382a80aa62e16e074f105fb9a8d6c\workspace\transformed\lifecycle-process-2.8.3\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\e41faba65f9b78fa4d5dd1b98bb6d527\workspace\transformed\lifecycle-runtime-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\e41faba65f9b78fa4d5dd1b98bb6d527\workspace\transformed\lifecycle-runtime-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\3a02516e308351161bb3621d49110803\workspace\transformed\lifecycle-viewmodel-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\3a02516e308351161bb3621d49110803\workspace\transformed\lifecycle-viewmodel-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.7.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\2286dba655325cd7d07c0823ad3b502d\workspace\transformed\ui-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.7.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\2286dba655325cd7d07c0823ad3b502d\workspace\transformed\ui-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\fb1691e31f8496915b4aa7671cd441e1\workspace\transformed\activity-ktx-1.9.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\fb1691e31f8496915b4aa7671cd441e1\workspace\transformed\activity-ktx-1.9.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity:1.9.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\2711bdbbbac9eb2dd1761b66a62c6373\workspace\transformed\activity-1.9.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.9.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\2711bdbbbac9eb2dd1761b66a62c6373\workspace\transformed\activity-1.9.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\e7d01ce5c6d188b0f333c93dcc7eccfd\workspace\transformed\autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\e7d01ce5c6d188b0f333c93dcc7eccfd\workspace\transformed\autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.graphics:graphics-path:1.0.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\4124104c3659889adcc7e3f5794ad3c2\workspace\transformed\graphics-path-1.0.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\4124104c3659889adcc7e3f5794ad3c2\workspace\transformed\graphics-path-1.0.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core:1.13.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\e9497ea5da873dc18a9c630a32c955b8\workspace\transformed\core-1.13.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\e9497ea5da873dc18a9c630a32c955b8\workspace\transformed\core-1.13.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\83def72db7e1e6d2727178d215becbbc\workspace\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\83def72db7e1e6d2727178d215becbbc\workspace\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.13.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\b2b409bfff02e5b5f648da072159668f\workspace\transformed\core-ktx-1.13.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\b2b409bfff02e5b5f648da072159668f\workspace\transformed\core-ktx-1.13.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.room:room-runtime-android:2.8.5] C:\Users\Victus\.gradle\caches\9.3.0\transforms\daa8d98cd73e53e96ef701963718c4c7\workspace\transformed\room-runtime\AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-runtime-android:2.8.5] C:\Users\Victus\.gradle\caches\9.3.0\transforms\daa8d98cd73e53e96ef701963718c4c7\workspace\transformed\room-runtime\AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-ktx:2.8.5] C:\Users\Victus\.gradle\caches\9.3.0\transforms\de665b5b6ac6a121e8e7a65188497164\workspace\transformed\room-ktx-2.8.5\AndroidManifest.xml:20:5-44
+MERGED from [androidx.room:room-ktx:2.8.5] C:\Users\Victus\.gradle\caches\9.3.0\transforms\de665b5b6ac6a121e8e7a65188497164\workspace\transformed\room-ktx-2.8.5\AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\c7dce907cad889497816af36fa83a4da\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\c7dce907cad889497816af36fa83a4da\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\af29c6c83cf4236f5b33fb7106e43a2e\workspace\transformed\runtime-saveable-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\af29c6c83cf4236f5b33fb7106e43a2e\workspace\transformed\runtime-saveable-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.7.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\5cb0f5fd0aa55cc0f0fe339e31f3dc60\workspace\transformed\runtime-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.7.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\5cb0f5fd0aa55cc0f0fe339e31f3dc60\workspace\transformed\runtime-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.test.services:storage:1.6.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\1acc7fdfc0707996f8738542d1292ab7\workspace\transformed\storage-1.6.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.test.services:storage:1.6.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\1acc7fdfc0707996f8738542d1292ab7\workspace\transformed\storage-1.6.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.test:monitor:1.8.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\e16a9b966baee836a2d8873858501b5f\workspace\transformed\monitor-1.8.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.test:monitor:1.8.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\e16a9b966baee836a2d8873858501b5f\workspace\transformed\monitor-1.8.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.annotation:annotation-experimental:1.5.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\deb58b8c9d07a378243e33088561cda9\workspace\transformed\annotation-experimental-1.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.5.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\deb58b8c9d07a378243e33088561cda9\workspace\transformed\annotation-experimental-1.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\c506f5b9d9a7546ac8b299b985a574fa\workspace\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\c506f5b9d9a7546ac8b299b985a574fa\workspace\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\ae5772b2513bacaa374ecb69e3f945cc\workspace\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\ae5772b2513bacaa374ecb69e3f945cc\workspace\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\479028652969c9a02fce7c7e93389a95\workspace\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\479028652969c9a02fce7c7e93389a95\workspace\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\bb16132962ad6a61afcf9cbb83a09398\workspace\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\bb16132962ad6a61afcf9cbb83a09398\workspace\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.1.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\543604ac9d5ebf7d28089493007dff5b\workspace\transformed\tracing-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.1.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\543604ac9d5ebf7d28089493007dff5b\workspace\transformed\tracing-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.sqlite:sqlite-framework-android:2.6.2] C:\Users\Victus\.gradle\caches\9.3.0\transforms\a7688a1a8b96147930d1f8057f4de115\workspace\transformed\sqlite-framework\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework-android:2.6.2] C:\Users\Victus\.gradle\caches\9.3.0\transforms\a7688a1a8b96147930d1f8057f4de115\workspace\transformed\sqlite-framework\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-android:2.6.2] C:\Users\Victus\.gradle\caches\9.3.0\transforms\e78cc2fd161a6961f23d19d931e3f090\workspace\transformed\sqlite\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-android:2.6.2] C:\Users\Victus\.gradle\caches\9.3.0\transforms\e78cc2fd161a6961f23d19d931e3f090\workspace\transformed\sqlite\AndroidManifest.xml:20:5-44
+	android:targetSdkVersion
+		INJECTED from E:\Mobile\JetPackNavigatePeopleRoomCrudStarter\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from E:\Mobile\JetPackNavigatePeopleRoomCrudStarter\app\src\main\AndroidManifest.xml
+activity#androidx.activity.ComponentActivity
+ADDED from [androidx.compose.ui:ui-test-manifest:1.7.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\9009b54f47de035f5d5ce85b65a06525\workspace\transformed\ui-test-manifest-1.7.3\AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.7.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\9009b54f47de035f5d5ce85b65a06525\workspace\transformed\ui-test-manifest-1.7.3\AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.7.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\9009b54f47de035f5d5ce85b65a06525\workspace\transformed\ui-test-manifest-1.7.3\AndroidManifest.xml:24:13-63
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\ad1f443d84fcca8c87d9a09cdf872a79\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\da0382a80aa62e16e074f105fb9a8d6c\workspace\transformed\lifecycle-process-2.8.3\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\da0382a80aa62e16e074f105fb9a8d6c\workspace\transformed\lifecycle-process-2.8.3\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\c7dce907cad889497816af36fa83a4da\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\c7dce907cad889497816af36fa83a4da\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\bb16132962ad6a61afcf9cbb83a09398\workspace\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\bb16132962ad6a61afcf9cbb83a09398\workspace\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\ad1f443d84fcca8c87d9a09cdf872a79\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\ad1f443d84fcca8c87d9a09cdf872a79\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\ad1f443d84fcca8c87d9a09cdf872a79\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\ad1f443d84fcca8c87d9a09cdf872a79\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\ad1f443d84fcca8c87d9a09cdf872a79\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\ad1f443d84fcca8c87d9a09cdf872a79\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\ad1f443d84fcca8c87d9a09cdf872a79\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+uses-permission#android.permission.REORDER_TASKS
+ADDED from [androidx.test:core:1.7.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\f7abd21a581d4a4d8ad406787fcf11f7\workspace\transformed\core-1.7.0\AndroidManifest.xml:24:5-72
+	android:name
+		ADDED from [androidx.test:core:1.7.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\f7abd21a581d4a4d8ad406787fcf11f7\workspace\transformed\core-1.7.0\AndroidManifest.xml:24:22-69
+activity#androidx.test.core.app.InstrumentationActivityInvoker$BootstrapActivity
+ADDED from [androidx.test:core:1.7.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\f7abd21a581d4a4d8ad406787fcf11f7\workspace\transformed\core-1.7.0\AndroidManifest.xml:27:9-34:20
+	android:exported
+		ADDED from [androidx.test:core:1.7.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\f7abd21a581d4a4d8ad406787fcf11f7\workspace\transformed\core-1.7.0\AndroidManifest.xml:29:13-36
+	android:theme
+		ADDED from [androidx.test:core:1.7.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\f7abd21a581d4a4d8ad406787fcf11f7\workspace\transformed\core-1.7.0\AndroidManifest.xml:30:13-56
+	android:name
+		ADDED from [androidx.test:core:1.7.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\f7abd21a581d4a4d8ad406787fcf11f7\workspace\transformed\core-1.7.0\AndroidManifest.xml:28:13-99
+intent-filter#category:name:android.intent.category.LAUNCHER
+ADDED from [androidx.test:core:1.7.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\f7abd21a581d4a4d8ad406787fcf11f7\workspace\transformed\core-1.7.0\AndroidManifest.xml:31:13-33:29
+	android:priority
+		ADDED from [androidx.test:core:1.7.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\f7abd21a581d4a4d8ad406787fcf11f7\workspace\transformed\core-1.7.0\AndroidManifest.xml:31:28-51
+activity#androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity
+ADDED from [androidx.test:core:1.7.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\f7abd21a581d4a4d8ad406787fcf11f7\workspace\transformed\core-1.7.0\AndroidManifest.xml:35:9-42:20
+	android:exported
+		ADDED from [androidx.test:core:1.7.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\f7abd21a581d4a4d8ad406787fcf11f7\workspace\transformed\core-1.7.0\AndroidManifest.xml:37:13-36
+	android:theme
+		ADDED from [androidx.test:core:1.7.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\f7abd21a581d4a4d8ad406787fcf11f7\workspace\transformed\core-1.7.0\AndroidManifest.xml:38:13-56
+	android:name
+		ADDED from [androidx.test:core:1.7.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\f7abd21a581d4a4d8ad406787fcf11f7\workspace\transformed\core-1.7.0\AndroidManifest.xml:36:13-95
+activity#androidx.test.core.app.InstrumentationActivityInvoker$EmptyFloatingActivity
+ADDED from [androidx.test:core:1.7.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\f7abd21a581d4a4d8ad406787fcf11f7\workspace\transformed\core-1.7.0\AndroidManifest.xml:43:9-50:20
+	android:exported
+		ADDED from [androidx.test:core:1.7.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\f7abd21a581d4a4d8ad406787fcf11f7\workspace\transformed\core-1.7.0\AndroidManifest.xml:45:13-36
+	android:theme
+		ADDED from [androidx.test:core:1.7.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\f7abd21a581d4a4d8ad406787fcf11f7\workspace\transformed\core-1.7.0\AndroidManifest.xml:46:13-62
+	android:name
+		ADDED from [androidx.test:core:1.7.0] C:\Users\Victus\.gradle\caches\9.3.0\transforms\f7abd21a581d4a4d8ad406787fcf11f7\workspace\transformed\core-1.7.0\AndroidManifest.xml:44:13-103
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\da0382a80aa62e16e074f105fb9a8d6c\workspace\transformed\lifecycle-process-2.8.3\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\da0382a80aa62e16e074f105fb9a8d6c\workspace\transformed\lifecycle-process-2.8.3\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\Victus\.gradle\caches\9.3.0\transforms\da0382a80aa62e16e074f105fb9a8d6c\workspace\transformed\lifecycle-process-2.8.3\AndroidManifest.xml:30:17-78
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\e9497ea5da873dc18a9c630a32c955b8\workspace\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\e9497ea5da873dc18a9c630a32c955b8\workspace\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\e9497ea5da873dc18a9c630a32c955b8\workspace\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+permission#com.example.jetpacknavigatepeopleroomcrud.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\e9497ea5da873dc18a9c630a32c955b8\workspace\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\e9497ea5da873dc18a9c630a32c955b8\workspace\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\e9497ea5da873dc18a9c630a32c955b8\workspace\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\e9497ea5da873dc18a9c630a32c955b8\workspace\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\e9497ea5da873dc18a9c630a32c955b8\workspace\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+uses-permission#com.example.jetpacknavigatepeopleroomcrud.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\e9497ea5da873dc18a9c630a32c955b8\workspace\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\e9497ea5da873dc18a9c630a32c955b8\workspace\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+service#androidx.room.MultiInstanceInvalidationService
+ADDED from [androidx.room:room-runtime-android:2.8.5] C:\Users\Victus\.gradle\caches\9.3.0\transforms\daa8d98cd73e53e96ef701963718c4c7\workspace\transformed\room-runtime\AndroidManifest.xml:24:9-28:63
+	android:exported
+		ADDED from [androidx.room:room-runtime-android:2.8.5] C:\Users\Victus\.gradle\caches\9.3.0\transforms\daa8d98cd73e53e96ef701963718c4c7\workspace\transformed\room-runtime\AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.room:room-runtime-android:2.8.5] C:\Users\Victus\.gradle\caches\9.3.0\transforms\daa8d98cd73e53e96ef701963718c4c7\workspace\transformed\room-runtime\AndroidManifest.xml:28:13-60
+	android:directBootAware
+		ADDED from [androidx.room:room-runtime-android:2.8.5] C:\Users\Victus\.gradle\caches\9.3.0\transforms\daa8d98cd73e53e96ef701963718c4c7\workspace\transformed\room-runtime\AndroidManifest.xml:26:13-43
+	android:name
+		ADDED from [androidx.room:room-runtime-android:2.8.5] C:\Users\Victus\.gradle\caches\9.3.0\transforms\daa8d98cd73e53e96ef701963718c4c7\workspace\transformed\room-runtime\AndroidManifest.xml:25:13-74
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\c7dce907cad889497816af36fa83a4da\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\c7dce907cad889497816af36fa83a4da\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\c7dce907cad889497816af36fa83a4da\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\c7dce907cad889497816af36fa83a4da\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\c7dce907cad889497816af36fa83a4da\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\c7dce907cad889497816af36fa83a4da\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\c7dce907cad889497816af36fa83a4da\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\c7dce907cad889497816af36fa83a4da\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\c7dce907cad889497816af36fa83a4da\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\c7dce907cad889497816af36fa83a4da\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\c7dce907cad889497816af36fa83a4da\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\c7dce907cad889497816af36fa83a4da\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\c7dce907cad889497816af36fa83a4da\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\c7dce907cad889497816af36fa83a4da\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\c7dce907cad889497816af36fa83a4da\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\c7dce907cad889497816af36fa83a4da\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\c7dce907cad889497816af36fa83a4da\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\c7dce907cad889497816af36fa83a4da\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\c7dce907cad889497816af36fa83a4da\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\c7dce907cad889497816af36fa83a4da\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Victus\.gradle\caches\9.3.0\transforms\c7dce907cad889497816af36fa83a4da\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
