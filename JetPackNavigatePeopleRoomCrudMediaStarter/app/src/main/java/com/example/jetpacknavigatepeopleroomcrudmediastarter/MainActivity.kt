@@ -2,39 +2,44 @@ package com.example.jetpacknavigatepeopleroomcrudmediastarter
 
 import android.content.pm.PackageManager
 import android.graphics.BitmapFactory
+import android.media.MediaPlayer
+import android.media.MediaRecorder
 import android.net.Uri
+import android.os.Build
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.compose.setContent
+import androidx.activity.result.PickVisualMediaRequest
 import androidx.activity.result.contract.ActivityResultContracts
+import androidx.activity.result.contract.ActivityResultContracts.PickVisualMedia
 import androidx.compose.foundation.Image
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.clickable
-import androidx.compose.foundation.shape.CircleShape
-import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
-import androidx.compose.material3.Button
-import androidx.compose.material3.HorizontalDivider
-import androidx.compose.material3.IconButton
-import androidx.compose.material3.Icon
-import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedTextField
-import androidx.compose.material3.Text
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.CameraAlt
 import androidx.compose.material.icons.filled.Delete
 import androidx.compose.material.icons.filled.Person
+import androidx.compose.material3.Button
+import androidx.compose.material3.HorizontalDivider
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
@@ -59,8 +64,6 @@ import androidx.navigation.toRoute
 import kotlinx.coroutines.launch
 import kotlinx.serialization.Serializable
 import java.io.File
-import androidx.activity.result.contract.ActivityResultContracts.PickVisualMedia
-import androidx.activity.result.PickVisualMediaRequest
 
 private val seedPeople = listOf(
     Person(name = "Ada", age = 36),
@@ -93,16 +96,13 @@ fun PeopleNavHost(dao: PersonDao) {
     val navController: NavHostController = rememberNavController()
     val scope = rememberCoroutineScope()
 
-    // Seed the database with the original four people the first time the
-    // app runs on a device, so the list isn't empty on a fresh install —
-    // on every later launch, count() > 0 and this is a no-op.
     LaunchedEffect(Unit) {
         if (dao.count() == 0) {
             dao.insertAll(seedPeople)
         }
     }
-    // every time people change as it is linking to the database -> recomposition
-    // this is how onpathpoto or whatever change and recomposition happens without saying it explicitly
+
+    // Every time the database table changes, Room emits a new list and Compose recomposes.
     val people by dao.getAll().collectAsState(initial = emptyList())
 
     NavHost(navController = navController, startDestination = PeopleList) {
@@ -116,7 +116,12 @@ fun PeopleNavHost(dao: PersonDao) {
                     scope.launch { dao.insert(Person(name = name, age = age)) }
                 },
                 onDeletePerson = { person ->
-                    scope.launch { dao.delete(person) }
+                    scope.launch {
+                        // DB-first, file-second cleanup
+                        dao.delete(person)
+                        person.photoPath?.let { File(it).delete() }
+                        person.audioPath?.let { File(it).delete() }
+                    }
                 }
             )
         }
@@ -132,8 +137,39 @@ fun PeopleNavHost(dao: PersonDao) {
                     }
                 },
                 onPhotoTaken = { newPhotoPath ->
+                    val oldPhotoPath = person.photoPath
                     scope.launch {
                         dao.update(person.copy(photoPath = newPhotoPath))
+                        if (oldPhotoPath != null && oldPhotoPath != newPhotoPath) {
+                            File(oldPhotoPath).delete()
+                        }
+                    }
+                },
+                onDeletePhoto = {
+                    val oldPhotoPath = person.photoPath
+                    if (oldPhotoPath != null) {
+                        scope.launch {
+                            dao.update(person.copy(photoPath = null))
+                            File(oldPhotoPath).delete()
+                        }
+                    }
+                },
+                onAudioRecorded = { newAudioPath ->
+                    val oldAudioPath = person.audioPath
+                    scope.launch {
+                        dao.update(person.copy(audioPath = newAudioPath))
+                        if (oldAudioPath != null && oldAudioPath != newAudioPath) {
+                            File(oldAudioPath).delete()
+                        }
+                    }
+                },
+                onDeleteAudio = {
+                    val oldAudioPath = person.audioPath
+                    if (oldAudioPath != null) {
+                        scope.launch {
+                            dao.update(person.copy(audioPath = null))
+                            File(oldAudioPath).delete()
+                        }
                     }
                 }
             )
@@ -182,9 +218,11 @@ fun AddPersonForm(onAddPerson: (name: String, age: Int) -> Unit) {
     var name by remember { mutableStateOf("") }
     var ageText by remember { mutableStateOf("") }
 
-    Column(modifier = Modifier
-        .fillMaxWidth()
-        .padding(16.dp)) {
+    Column(
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(16.dp)
+    ) {
         Row(modifier = Modifier.fillMaxWidth()) {
             OutlinedTextField(
                 value = name,
@@ -224,7 +262,10 @@ fun PersonDetailsScreen(
     person: Person,
     onBackClick: () -> Unit,
     onUpdatePerson: (name: String, age: Int) -> Unit,
-    onPhotoTaken: (photoPath: String) -> Unit
+    onPhotoTaken: (photoPath: String) -> Unit,
+    onDeletePhoto: () -> Unit,
+    onAudioRecorded: (audioPath: String) -> Unit,
+    onDeleteAudio: () -> Unit
 ) {
     Column(
         modifier = Modifier
@@ -233,16 +274,21 @@ fun PersonDetailsScreen(
         verticalArrangement = Arrangement.Center,
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
-        // key = person.id: without it, this exact bug would be this course's
-        // own recomposition-internals lecture all over again — navigating
-        // from one person's details to another's reuses the same call site,
-        // so a bare remember(pendingPhotoUri) inside PersonPhoto would keep
-        // showing the PREVIOUS person's in-flight camera state. NavHost's
-        // own per-entry keying (see that lecture's section 1.5) already
-        // protects against this for the screen as a whole, the same way it
-        // protected EditPersonForm — but it's worth re-anchoring here.
-        PersonPhoto(person = person, onPhotoTaken = onPhotoTaken)
-        Text(text = "Name: ${person.name}", fontSize = 24.sp)
+        PersonPhoto(
+            person = person,
+            onPhotoTaken = onPhotoTaken,
+            onDeletePhoto = onDeletePhoto
+        )
+        PersonAudio(
+            person = person,
+            onAudioRecorded = onAudioRecorded,
+            onDeleteAudio = onDeleteAudio
+        )
+        Text(
+            text = "Name: ${person.name}",
+            fontSize = 24.sp,
+            modifier = Modifier.padding(top = 16.dp)
+        )
         Text(
             text = "Age: ${person.age}",
             fontSize = 24.sp,
@@ -256,37 +302,32 @@ fun PersonDetailsScreen(
 }
 
 @Composable
-fun PersonPhoto(person: Person, onPhotoTaken: (photoPath: String) -> Unit) {
+fun PersonPhoto(
+    person: Person,
+    onPhotoTaken: (photoPath: String) -> Unit,
+    onDeletePhoto: () -> Unit
+) {
     val context = LocalContext.current
 
-    // The file the camera app is about to write into, and the content://
-    // Uri (see PhotoFiles.kt) we hand it so it can do so. Both must be
-    // created BEFORE launching the camera, and both must survive this
-    // composable being torn down and recreated while the camera app is
-    // in the foreground (e.g. on a low-memory device) — remember(person.id)
-    // alone would NOT survive that, which is exactly why this is
-    // rememberSaveable in spirit but, since a File/Uri isn't directly
-    // saveable, is instead recreated fresh on every photo attempt rather
-    // than relying on process survival at all.
     var pendingPhotoFile by remember(person.id) { mutableStateOf<File?>(null) }
 
-    val takePictureLauncher = rememberLauncherForActivityResult( // what you launching and what to when you launch
-        contract = ActivityResultContracts.TakePicture() //open the camera, write to uri
-    ) { success -> //callback
+    val takePictureLauncher = rememberLauncherForActivityResult(
+        contract = ActivityResultContracts.TakePicture()
+    ) { success ->
         val file = pendingPhotoFile
         if (success && file != null) {
             onPhotoTaken(file.absolutePath)
+        } else {
+            // User canceled the camera: remove the empty pre-created file
+            file?.delete()
         }
         pendingPhotoFile = null
     }
 
-    // 1. Photo Picker launcher (requires NO storage/media runtime permission)
-    // The current lib said the app doesn't ask for permission for 1. documentation 2. if me no want me no pass pic
     val pickPhotoLauncher = rememberLauncherForActivityResult(
         contract = PickVisualMedia()
-    ) { uri: Uri? -> //call back when the activity of open the select photo
-        if (uri != null) { //uri a place holder (like foo)
-            // Create a brand-new, empty timestamped file in our app's private files/photos/ folder.
+    ) { uri: Uri? ->
+        if (uri != null) {
             val destFile = newPhotoFile(context, person.id)
             context.contentResolver.openInputStream(uri)?.use { input ->
                 destFile.outputStream().use { output ->
@@ -308,72 +349,217 @@ fun PersonPhoto(person: Person, onPhotoTaken: (photoPath: String) -> Unit) {
     ) { granted -> if (granted) launchCamera() }
 
     val photoPath = person.photoPath
-    Box(
-        modifier = Modifier
-            .size(120.dp)
-            .clip(CircleShape)
-            .clickable {
-                val alreadyGranted = ContextCompat.checkSelfPermission(
-                    context,
-                    android.Manifest.permission.CAMERA
-                ) == PackageManager.PERMISSION_GRANTED
+    Column(horizontalAlignment = Alignment.CenterHorizontally) {
+        Box(
+            modifier = Modifier
+                .size(120.dp)
+                .clip(CircleShape)
+                .clickable {
+                    val alreadyGranted = ContextCompat.checkSelfPermission(
+                        context,
+                        android.Manifest.permission.CAMERA
+                    ) == PackageManager.PERMISSION_GRANTED
 
-                // The manifest declaration from Part 1 is necessary but not
-                // sufficient — CAMERA is a "dangerous" permission (unlike
-                // INTERNET), so the user must also grant it at runtime, the
-                // first time (and every time, if they'd previously denied
-                // it), via this explicit request.
-                if (alreadyGranted) launchCamera() else {
-                    requestCameraPermissionLauncher.launch(android.Manifest.permission.CAMERA)
-                }
-            },
-        contentAlignment = Alignment.Center
-    ) {
-        val bitmap = remember(photoPath) { //recompose when photopath aka key change
+                    if (alreadyGranted) launchCamera() else {
+                        requestCameraPermissionLauncher.launch(android.Manifest.permission.CAMERA)
+                    }
+                },
+            contentAlignment = Alignment.Center
+        ) {
             // WITH remember(photoPath): caches the decoded Bitmap in memory and ONLY re-runs
             // BitmapFactory.decodeFile(it) when photoPath actually changes.
             // WITHOUT remember(photoPath): still works, but re-reads and decodes the JPEG from disk
             // on EVERY recomposition in PersonPhoto (even when photoPath didn't change), causing UI lag.
-            photoPath?.let { BitmapFactory.decodeFile(it) } // if not null do the {}, if yes, leave like ex-wife
-        }
-        if (bitmap != null) {
-            // Image will appeare depense on bitmap, if anything change in bitmap, the image will appeare
-            Image(
-                bitmap = bitmap.asImageBitmap(),
-                contentDescription = "Photo of ${person.name}",
-                modifier = Modifier.fillMaxSize()
-            )
-        } else {
+            val bitmap = remember(photoPath) {
+                photoPath?.let { BitmapFactory.decodeFile(it) }
+            }
+            if (bitmap != null) {
+                Image(
+                    bitmap = bitmap.asImageBitmap(),
+                    contentDescription = "Photo of ${person.name}",
+                    modifier = Modifier.fillMaxSize()
+                )
+            } else {
+                Icon(
+                    imageVector = Icons.Filled.Person,
+                    contentDescription = "No photo of ${person.name} yet — tap to take one",
+                    modifier = Modifier.fillMaxSize(),
+                    tint = MaterialTheme.colorScheme.onSurfaceVariant
+                )
+            }
             Icon(
-                imageVector = Icons.Filled.Person,
-                contentDescription = "No photo of ${person.name} yet — tap to take one",
-                modifier = Modifier.fillMaxSize(),
-                tint = MaterialTheme.colorScheme.onSurfaceVariant
+                imageVector = Icons.Filled.CameraAlt,
+                contentDescription = null,
+                modifier = Modifier
+                    .align(Alignment.BottomEnd)
+                    .size(28.dp)
+                    .clip(CircleShape),
+                tint = MaterialTheme.colorScheme.primary
             )
         }
 
-        // This will appeare
-        Icon(
-            imageVector = Icons.Filled.CameraAlt,
-            contentDescription = null,
-            modifier = Modifier
-                .align(Alignment.BottomEnd)
-                .size(28.dp)
-                .clip(CircleShape),
-            tint = MaterialTheme.colorScheme.primary
-        )
+        Row(
+            modifier = Modifier.padding(top = 8.dp),
+            horizontalArrangement = Arrangement.spacedBy(8.dp)
+        ) {
+            Button(
+                onClick = {
+                    pickPhotoLauncher.launch(
+                        PickVisualMediaRequest(PickVisualMedia.ImageOnly)
+                    )
+                }
+            ) {
+                Text("Choose from Album")
+            }
+
+            if (person.photoPath != null) {
+                Button(onClick = onDeletePhoto) {
+                    Text("Remove Photo")
+                }
+            }
+        }
+    }
+}
+
+@Composable
+fun PersonAudio(
+    person: Person,
+    onAudioRecorded: (audioPath: String) -> Unit,
+    onDeleteAudio: () -> Unit
+) {
+    val context = LocalContext.current
+
+    var isRecording by remember(person.id) { mutableStateOf(false) }
+    var isPlaying by remember(person.id) { mutableStateOf(false) }
+    var recorder by remember(person.id) { mutableStateOf<MediaRecorder?>(null) }
+    var player by remember(person.id) { mutableStateOf<MediaPlayer?>(null) }
+    var pendingAudioFile by remember(person.id) { mutableStateOf<File?>(null) }
+
+    // Always release native microphone/player locks if the user leaves the screen
+    DisposableEffect(person.id) {
+        onDispose {
+            try {
+                recorder?.stop()
+            } catch (_: Exception) { }
+            recorder?.release()
+            if (isRecording) {
+                pendingAudioFile?.delete()
+            }
+            player?.release()
+        }
     }
 
-    // 2. Button to open the system album / gallery picker
-    Button(
-        onClick = {
-            pickPhotoLauncher.launch(
-                PickVisualMediaRequest(PickVisualMedia.ImageOnly)
-            )
-        },
-        modifier = Modifier.padding(top = 8.dp)
+    fun startRecording() {
+        player?.release()
+        player = null
+        isPlaying = false
+
+        val file = newAudioFile(context, person.id)
+        pendingAudioFile = file
+
+        val newRecorder = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
+            MediaRecorder(context)
+        } else {
+            @Suppress("DEPRECATION")
+            MediaRecorder()
+        }.apply {
+            setAudioSource(MediaRecorder.AudioSource.MIC)
+            setOutputFormat(MediaRecorder.OutputFormat.MPEG_4)
+            setAudioEncoder(MediaRecorder.AudioEncoder.AAC)
+            setOutputFile(file.absolutePath)
+            prepare()
+            start()
+        }
+        recorder = newRecorder
+        isRecording = true
+    }
+
+    fun stopRecording() {
+        try {
+            recorder?.stop()
+        } catch (_: RuntimeException) {
+            pendingAudioFile?.delete()
+            pendingAudioFile = null
+        } finally {
+            recorder?.release()
+            recorder = null
+            isRecording = false
+        }
+        pendingAudioFile?.let { file ->
+            if (file.exists() && file.length() > 0L) {
+                onAudioRecorded(file.absolutePath)
+            } else {
+                file.delete()
+            }
+        }
+        pendingAudioFile = null
+    }
+
+    fun togglePlayback() {
+        val path = person.audioPath ?: return
+        if (isPlaying) {
+            player?.stop()
+            player?.release()
+            player = null
+            isPlaying = false
+        } else {
+            val newPlayer = MediaPlayer().apply {
+                setDataSource(path)
+                prepare()
+                setOnCompletionListener {
+                    it.release()
+                    player = null
+                    isPlaying = false
+                }
+                start()
+            }
+            player = newPlayer
+            isPlaying = true
+        }
+    }
+
+    val requestMicPermissionLauncher = rememberLauncherForActivityResult(
+        contract = ActivityResultContracts.RequestPermission()
+    ) { granted ->
+        if (granted) startRecording()
+    }
+
+    Row(
+        modifier = Modifier.padding(top = 12.dp),
+        horizontalArrangement = Arrangement.spacedBy(8.dp)
     ) {
-        Text("Choose from Album")
+        Button(
+            onClick = {
+                if (isRecording) {
+                    stopRecording()
+                } else {
+                    val granted = ContextCompat.checkSelfPermission(
+                        context,
+                        android.Manifest.permission.RECORD_AUDIO
+                    ) == PackageManager.PERMISSION_GRANTED
+                    if (granted) startRecording()
+                    else requestMicPermissionLauncher.launch(android.Manifest.permission.RECORD_AUDIO)
+                }
+            }
+        ) {
+            Text(if (isRecording) "Stop Recording" else "Record Voice")
+        }
+
+        if (person.audioPath != null && !isRecording) {
+            Button(onClick = { togglePlayback() }) {
+                Text(if (isPlaying) "Stop" else "Play")
+            }
+            Button(
+                onClick = {
+                    player?.release()
+                    player = null
+                    isPlaying = false
+                    onDeleteAudio()
+                }
+            ) {
+                Text("Delete Audio")
+            }
+        }
     }
 }
 
@@ -382,9 +568,11 @@ fun EditPersonForm(person: Person, onUpdatePerson: (name: String, age: Int) -> U
     var name by remember(person.id) { mutableStateOf(person.name) }
     var ageText by remember(person.id) { mutableStateOf(person.age.toString()) }
 
-    Column(modifier = Modifier
-        .fillMaxWidth()
-        .padding(top = 24.dp)) {
+    Column(
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(top = 24.dp)
+    ) {
         Row(modifier = Modifier.fillMaxWidth()) {
             OutlinedTextField(
                 value = name,

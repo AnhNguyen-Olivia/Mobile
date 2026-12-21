@@ -21,6 +21,12 @@ fun newPhotoFile(context: Context, personId: Int): File {
     return File(photosDir, fileName)
 }
 
+fun newAudioFile(context: Context, personId: Int): File {
+    val audioDir = File(context.filesDir, "audio").apply { mkdirs() }
+    val fileName = "person_${personId}_${System.currentTimeMillis()}.m4a"
+    return File(audioDir, fileName)
+}
+
 /**
  * Turns a private File into the content:// Uri the camera app needs: the
  * camera runs as a different app entirely, and Android (since API 29) no

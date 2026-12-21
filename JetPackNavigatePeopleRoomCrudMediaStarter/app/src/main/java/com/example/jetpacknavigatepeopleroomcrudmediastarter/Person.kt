@@ -14,5 +14,6 @@ data class Person(
     // only ever stores this path, never the image bytes themselves — see
     // the instructor guide for why a file on disk, not a BLOB column, is
     // the right place for something this large.
-    val photoPath: String? = null
+    val photoPath: String? = null,
+    val audioPath: String? = null
 )

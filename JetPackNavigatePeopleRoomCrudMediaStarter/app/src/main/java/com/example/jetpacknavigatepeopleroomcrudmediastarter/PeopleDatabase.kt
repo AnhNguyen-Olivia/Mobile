@@ -5,7 +5,8 @@ import androidx.room.Database
 import androidx.room.Room
 import androidx.room.RoomDatabase
 
-@Database(entities = [Person::class], version = 1, exportSchema = false)
+// 1. Bump version from 1 -> 2 because Person gained a new column (audioPath)
+@Database(entities = [Person::class], version = 2, exportSchema = false)
 abstract class PeopleDatabase : RoomDatabase() {
     abstract fun personDao(): PersonDao
 
@@ -13,10 +14,6 @@ abstract class PeopleDatabase : RoomDatabase() {
         @Volatile
         private var instance: PeopleDatabase? = null
 
-        // Overridden by instrumented tests (see PeopleNavHostTest.kt) before
-        // MainActivity is ever launched, so the real app and a real device's
-        // own "people.db" are never touched by a test run. Production code
-        // never sets this — it only ever reads the default.
         @Volatile
         var databaseName: String = "people.db"
 
@@ -26,7 +23,11 @@ abstract class PeopleDatabase : RoomDatabase() {
                     context.applicationContext,
                     PeopleDatabase::class.java,
                     databaseName
-                ).build().also { instance = it }
+                )
+                    // 2. Allow Room to wipe and recreate the table when version increases
+                    //    without a manual Migration object (fine for dev/labs; wipes existing rows).
+                    .fallbackToDestructiveMigration(dropAllTables = true)
+                    .build().also { instance = it }
             }
         }
     }
